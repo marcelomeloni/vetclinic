@@ -1,0 +1,76 @@
+.loading { color: #6B7F73; font-size: 0.875rem; }
+
+.wrapper { display: flex; flex-direction: column; gap: 28px; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #FFFFFF;
+  border: 1px solid #E8F0EB;
+  border-radius: 12px;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  border-top: 3px solid var(--cor, #2E7D52);
+  transition: box-shadow 0.2s;
+}
+
+.card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+
+.cardIcone { font-size: 22px; }
+.cardValor { font-size: 2rem; font-weight: 800; color: #1A2E22; line-height: 1; }
+.cardLabel { font-size: 0.75rem; color: #6B7F73; text-align: center; font-weight: 500; }
+
+.secao { background: #FFFFFF; border: 1px solid #E8F0EB; border-radius: 12px; overflow: hidden; }
+
+.secaoTitulo {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1A2E22;
+  padding: 14px 16px;
+  border-bottom: 1px solid #F0F7F3;
+  margin: 0;
+  background: #F6FBF8;
+}
+
+.lista { display: flex; flex-direction: column; }
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #F0F7F3;
+  transition: background 0.1s;
+}
+
+.item:last-child { border-bottom: none; }
+.item:hover { background: #FAFCFB; }
+
+.itemIcon { font-size: 20px; flex-shrink: 0; }
+
+.itemInfo { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.itemInfo strong { font-size: 0.875rem; color: #1A2E22; font-weight: 600; }
+.itemInfo span   { font-size: 0.78rem; color: #6B7F73; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.itemDireita { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex-shrink: 0; }
+.itemData    { font-size: 0.72rem; color: #A0B0A8; }
+
+.badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.agendada  { background: #E8F5EE; color: #2E7D52; }
+.realizada { background: #F0F0F0; color: #6B7F73; }
+.cancelada { background: #FDECEA; color: #C62828; }

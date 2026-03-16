@@ -1,0 +1,362 @@
+.container {
+  padding: 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ── ESTADOS DE CARREGAMENTO / VAZIO ── */
+.estadoCentral {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 16px;
+  text-align: center;
+  color: #64748b;
+  min-height: 400px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e2e8f0;
+  border-top-color: #16a34a;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── CARDS ESTATÍSTICOS ── */
+.estatisticasGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.statCard {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  border-color: #cbd5e1;
+}
+
+.statIconWrapper {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.statInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statValor {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1e293b;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+
+.statLabel {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ── SEÇÃO AGENDA DO DIA ── */
+.secao {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.secaoHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 12px;
+}
+
+.secaoTitulo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.secaoData {
+  font-size: 0.9rem;
+  color: #64748b;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.emptyAgenda {
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 16px;
+  padding: 64px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.emptyAgendaIcon {
+  color: #cbd5e1;
+  margin-bottom: 16px;
+}
+
+.emptyAgenda h3 {
+  margin: 0 0 8px;
+  color: #334155;
+  font-size: 1.15rem;
+}
+
+.emptyAgenda p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.listaAgenda {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.agendaItem {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+  transition: all 0.2s ease;
+}
+
+.agendaItem:hover {
+  border-color: #cbd5e1;
+  background: #f8fafc;
+}
+
+.agendaItemAtrasado {
+  border-left: 4px solid #f59e0b;
+}
+
+.agendaItemTempo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: #16a34a;
+  min-width: 64px;
+}
+
+.agendaItemHora {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.agendaItemDivisor {
+  width: 1px;
+  height: 48px;
+  background-color: #e2e8f0;
+}
+
+.agendaItemConteudo {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.agendaItemPrincipal {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 200px;
+}
+
+.petAvatar {
+  width: 48px;
+  height: 48px;
+  background: #f0fdf4;
+  color: #16a34a;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.petInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.petInfo strong {
+  font-size: 1.05rem;
+  color: #1e293b;
+}
+
+.petInfo span {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.agendaItemDetalhes {
+  display: flex;
+  gap: 32px;
+}
+
+.detalheBloco {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detalheLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #94a3b8;
+  letter-spacing: 0.5px;
+}
+
+.detalheValor {
+  font-size: 0.95rem;
+  color: #334155;
+  font-weight: 500;
+}
+
+.agendaItemAcoes {
+  display: flex;
+  min-width: 120px;
+  justify-content: flex-end;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+/* ── PET GRID (DASHBOARD CLIENTE) ── */
+.petGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.petCard {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+  transition: all 0.2s ease;
+}
+
+.petCard:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+}
+
+.petCardAvatar {
+  width: 48px;
+  height: 48px;
+  background: #f3f4f6;
+  color: #6b7280;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.petCardInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.petCardInfo strong {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.petCardInfo span {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.petCardTags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: auto; 
+  padding-top: 16px;
+  border-top: 1px dashed #e2e8f0;
+}
+
+.petTag {
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.agendaItemSubTempo {
+  font-size: 0.85rem;
+  color: #64748b;
+  font-weight: 500;
+}
+.badge_emerald { background: #dcfce7; color: #16a34a; }
+.badge_slate { background: #f1f5f9; color: #64748b; }
+.badge_rose { background: #ffe4e6; color: #e11d48; }

@@ -1,0 +1,38 @@
+.container { display: flex; flex-direction: column; gap: 0; }
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 2px solid #E8F0EB;
+  margin-bottom: 24px;
+}
+
+.tab {
+  padding: 10px 20px;
+  border: none;
+  background: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #6B7F73;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.15s, border-color 0.15s;
+  border-radius: 6px 6px 0 0;
+}
+
+.tab:hover { color: #2E7D52; background: #F6FBF8; }
+
+.tabAtiva {
+  color: #2E7D52;
+  font-weight: 700;
+  border-bottom-color: #2E7D52;
+  background: #F6FBF8;
+}
+
+.conteudo { animation: fadeIn 0.2s ease; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

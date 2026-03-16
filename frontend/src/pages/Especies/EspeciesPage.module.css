@@ -1,0 +1,260 @@
+.container {
+  padding: 24px 0;
+  max-width: 600px;
+}
+
+.loading {
+  padding: 24px;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.formNova {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: #1e293b;
+  background: #ffffff;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.input:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.1);
+}
+
+.btnAdicionar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 24px;
+  background: #16a34a;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.btnAdicionar:hover:not(:disabled) {
+  background: #15803d;
+}
+
+.btnAdicionar:disabled {
+  background: #86efac;
+  cursor: not-allowed;
+}
+
+.lista {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f1f5f9;
+  transition: background 0.15s;
+}
+
+.item:hover {
+  background: #f8fafc;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.nomeEspecie {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #334155;
+}
+
+.edicaoWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 16px;
+}
+
+.inputEdicao {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1.5px solid #16a34a;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #1e293b;
+  outline: none;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.btnAcao {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.btnAcao:hover {
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.btnDanger:hover {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.btnIconSalvar {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background: #dcfce7;
+  color: #16a34a;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: all 0.2s;
+}
+
+.btnIconSalvar:hover {
+  background: #bbf7d0;
+}
+
+.btnIconCancelar {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background: #f1f5f9;
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: all 0.2s;
+}
+
+.btnIconCancelar:hover {
+  background: #e2e8f0;
+}
+
+.vazioState {
+  padding: 48px 0;
+  text-align: center;
+  color: #64748b;
+  background: #f8fafc;
+  border: 2px dashed #e2e8f0;
+  border-radius: 12px;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.confirmBox {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.confirmHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.confirmHeader h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #1e293b;
+}
+
+.warningIcon {
+  color: #dc2626;
+  background: #fef2f2;
+  padding: 8px;
+  border-radius: 50%;
+  box-sizing: content-box;
+}
+
+.confirmBox p {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.5;
+  margin: 0 0 24px 0;
+}
+
+.confirmAcoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btnCancelarConfirm {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #475569;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btnCancelarConfirm:hover {
+  background: #f8fafc;
+}
+
+.btnConfirmar {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #dc2626;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btnConfirmar:hover {
+  background: #b91c1c;
+}
